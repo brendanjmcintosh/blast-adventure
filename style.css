@@ -1,0 +1,7 @@
+
+body{font-family:Arial;margin:0;background:#eef2ff;text-align:center}
+.hud{background:#fff;padding:10px;position:sticky;top:0;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+#board{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;padding:8px;max-width:520px;margin:auto}
+.cell{aspect-ratio:1;border-radius:12px;transition:.2s transform}
+.cell:active{transform:scale(.9)}
+#msg{font-weight:bold;padding:8px}
